@@ -1,0 +1,1840 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#edf4ff;
+    color:#222;
+}
+
+/* ===========================
+   NAVIGATION
+=========================== */
+
+header{
+    width:100%;
+    background:#fff;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.navbar{
+
+    width:90%;
+    margin:auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:18px 0;
+}
+
+.logo h2{
+
+    color:#1b6df2;
+    font-size:30px;
+    font-weight:700;
+
+}
+
+.nav-links{
+
+    display:flex;
+    list-style:none;
+    gap:30px;
+
+}
+
+.nav-links li a{
+
+    text-decoration:none;
+    color:#333;
+    font-size:17px;
+    font-weight:500;
+    transition:.3s;
+
+}
+
+.nav-links li a:hover,
+.nav-links li a.active{
+
+    color:#1b6df2;
+
+}
+
+/* ===========================
+   HERO SECTION
+=========================== */
+
+.hero{
+
+    width:90%;
+    margin:70px auto;
+
+}
+
+.hero-content{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+
+}
+
+.left-content{
+
+    flex:1;
+
+}
+
+.left-content h3{
+
+    color:#1b6df2;
+    font-size:30px;
+    margin-bottom:10px;
+
+}
+
+.left-content h1{
+
+    font-size:55px;
+    margin-bottom:10px;
+
+}
+
+.left-content h2{
+
+    color:#666;
+    margin-bottom:25px;
+    font-size:28px;
+
+}
+
+.left-content p{
+
+    line-height:1.8;
+    font-size:18px;
+    color:#444;
+    text-align:justify;
+
+}
+
+.hero-btn{
+
+    margin-top:35px;
+
+}
+
+.btn,
+.btn2{
+
+    display:inline-block;
+    text-decoration:none;
+    padding:13px 28px;
+    border-radius:8px;
+    font-size:17px;
+    transition:.3s;
+    margin-right:15px;
+
+}
+
+.btn{
+
+    background:#1b6df2;
+    color:#fff;
+
+}
+
+.btn:hover{
+
+    background:#1555bf;
+
+}
+
+.btn2{
+
+    border:2px solid #1b6df2;
+    color:#1b6df2;
+
+}
+
+.btn2:hover{
+
+    background:#1b6df2;
+    color:#fff;
+
+}
+
+.right-content{
+
+    flex:1;
+    text-align:center;
+
+}
+
+.right-content img{
+
+    width:400px;
+    max-width:100%;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+
+}
+/*==========================================
+        ABOUT PAGE
+==========================================*/
+
+.about-hero{
+
+    width:90%;
+    margin:70px auto;
+    text-align:center;
+
+}
+
+.about-content{
+
+    background:#ffffff;
+    padding:50px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+.about-content img{
+
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:50%;
+    border:6px solid #1b6df2;
+    margin-bottom:25px;
+
+}
+
+.about-content h1{
+
+    font-size:42px;
+    color:#222;
+    margin-bottom:10px;
+
+}
+
+.about-content h3{
+
+    color:#1b6df2;
+    font-size:24px;
+    margin-bottom:20px;
+
+}
+
+.about-content p{
+
+    max-width:900px;
+    margin:auto;
+    line-height:1.9;
+    font-size:18px;
+    color:#555;
+
+}
+
+
+/*==========================================
+        ABOUT DETAILS
+==========================================*/
+
+.about-details{
+
+    width:90%;
+    margin:70px auto;
+    text-align:center;
+
+}
+
+.about-details h2{
+
+    font-size:38px;
+    color:#1b6df2;
+    margin-bottom:30px;
+
+}
+
+.about-details p{
+
+    max-width:950px;
+    margin:20px auto;
+    line-height:1.9;
+    font-size:18px;
+    color:#444;
+
+}
+
+
+/*==========================================
+    EDUCATION & EXPERIENCE
+==========================================*/
+
+.education-section,
+.experience-section{
+
+    width:90%;
+    margin:70px auto;
+    text-align:center;
+
+}
+
+.education-section h2,
+.experience-section h2{
+
+    font-size:36px;
+    color:#1b6df2;
+    margin-bottom:40px;
+
+}
+
+.info-card{
+
+    background:#ffffff;
+    padding:35px;
+    margin:25px auto;
+    border-radius:18px;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+    max-width:850px;
+    transition:.4s;
+
+}
+
+.info-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.info-card h3{
+
+    color:#222;
+    margin-bottom:15px;
+
+}
+
+.info-card p{
+
+    margin:8px 0;
+    color:#555;
+
+}
+
+.info-card span{
+
+    display:inline-block;
+    margin-top:15px;
+    color:#1b6df2;
+    font-weight:600;
+
+}
+/*==========================================
+        SKILL SECTIONS
+==========================================*/
+
+.other-skills,
+.ai-tools,
+.soft-skills,
+.languages{
+
+    width:90%;
+    margin:80px auto;
+    text-align:center;
+
+}
+
+.other-skills h2,
+.ai-tools h2,
+.soft-skills h2,
+.languages h2{
+
+    font-size:36px;
+    color:#1b6df2;
+    margin-bottom:40px;
+
+}
+
+.skill-grid{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+
+}
+
+.skill-box{
+
+    background:#ffffff;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    font-size:18px;
+    font-weight:500;
+
+    transition:.35s;
+
+}
+
+.skill-box:hover{
+
+    background:#1b6df2;
+    color:#fff;
+    transform:translateY(-8px);
+
+}
+
+
+/*==========================================
+        CAREER OBJECTIVE
+==========================================*/
+
+.career-objective{
+
+    width:90%;
+    margin:80px auto;
+    text-align:center;
+
+}
+
+.career-objective h2{
+
+    font-size:36px;
+    color:#1b6df2;
+    margin-bottom:30px;
+
+}
+
+.career-objective p{
+
+    max-width:900px;
+    margin:auto;
+
+    background:#fff;
+
+    padding:35px;
+
+    border-radius:18px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    line-height:1.9;
+
+    font-size:18px;
+
+    color:#444;
+
+}
+
+
+/*==========================================
+        FOOTER
+==========================================*/
+
+footer{
+
+    margin-top:80px;
+
+    background:#0f172a;
+
+    color:#fff;
+
+    text-align:center;
+
+    padding:50px 20px;
+
+}
+
+.footer-content h2{
+
+    font-size:32px;
+
+    margin-bottom:15px;
+
+}
+
+.footer-content p{
+
+    margin:12px 0;
+
+    color:#ddd;
+
+}
+
+.social-icons{
+
+    margin:25px 0;
+
+}
+
+.social-icons a{
+
+    color:#fff;
+
+    font-size:24px;
+
+    margin:0 12px;
+
+    transition:.3s;
+
+}
+
+.social-icons a:hover{
+
+    color:#38bdf8;
+
+}
+
+.copyright{
+
+    margin-top:20px;
+
+    font-size:15px;
+
+    color:#bbb;
+
+}
+/*==========================================
+        IMAGE HOVER
+==========================================*/
+
+.right-content img,
+.about-content img{
+
+    transition:.4s ease;
+
+}
+
+.right-content img:hover,
+.about-content img:hover{
+
+    transform:scale(1.05);
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+
+}
+
+
+/*==========================================
+        SMOOTH SCROLL
+==========================================*/
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+
+/*==========================================
+        SECTION TITLE
+==========================================*/
+
+section h2{
+
+    position:relative;
+    display:inline-block;
+    padding-bottom:10px;
+
+}
+
+section h2::after{
+
+    content:"";
+
+    width:70px;
+    height:4px;
+
+    background:#1b6df2;
+
+    position:absolute;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    bottom:0;
+
+    border-radius:10px;
+
+}
+
+
+/*==========================================
+        RESPONSIVE DESIGN
+==========================================*/
+
+@media(max-width:992px){
+
+.hero-content{
+
+    flex-direction:column-reverse;
+    text-align:center;
+
+}
+
+.left-content h1{
+
+    font-size:42px;
+
+}
+
+.left-content h2{
+
+    font-size:22px;
+
+}
+
+.left-content p{
+
+    text-align:center;
+
+}
+
+.navbar{
+
+    flex-direction:column;
+    gap:20px;
+
+}
+
+.nav-links{
+
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+
+}
+
+.about-content{
+
+    padding:35px;
+
+}
+
+.info-card{
+
+    padding:25px;
+
+}
+
+}
+
+
+@media(max-width:768px){
+
+.logo h2{
+
+    font-size:24px;
+
+}
+
+.nav-links li a{
+
+    font-size:15px;
+
+}
+
+.right-content img{
+
+    width:280px;
+
+}
+
+.about-content img{
+
+    width:180px;
+    height:180px;
+
+}
+
+.left-content h1{
+
+    font-size:34px;
+
+}
+
+.left-content h2{
+
+    font-size:20px;
+
+}
+
+.about-details h2,
+.education-section h2,
+.experience-section h2,
+.other-skills h2,
+.ai-tools h2,
+.soft-skills h2,
+.languages h2,
+.career-objective h2{
+
+    font-size:28px;
+
+}
+
+.skill-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+
+
+@media(max-width:480px){
+
+.hero{
+
+    margin-top:40px;
+
+}
+
+.left-content h1{
+
+    font-size:28px;
+
+}
+
+.left-content h2{
+
+    font-size:18px;
+
+}
+
+.left-content p{
+
+    font-size:16px;
+
+}
+
+.btn,
+.btn2{
+
+    display:block;
+    margin:15px auto;
+    width:220px;
+
+}
+
+.footer-content h2{
+
+    font-size:24px;
+
+}
+
+.footer-content p{
+
+    font-size:14px;
+
+}
+
+}
+/*==========================================
+            SKILLS PAGE
+==========================================*/
+
+.skills-hero{
+
+    width:90%;
+    margin:70px auto;
+    text-align:center;
+
+}
+
+.skills-hero h1{
+
+    font-size:48px;
+    color:#1b6df2;
+    margin-bottom:20px;
+
+}
+
+.skills-hero p{
+
+    max-width:850px;
+    margin:auto;
+    font-size:18px;
+    line-height:1.8;
+    color:#555;
+
+}
+
+/*========== Progress Section ==========*/
+
+.progress-section{
+
+    width:90%;
+    margin:70px auto;
+
+}
+
+.progress-section h2{
+
+    text-align:center;
+    font-size:38px;
+    color:#1b6df2;
+    margin-bottom:40px;
+
+}
+
+.progress-container{
+
+    max-width:900px;
+    margin:auto;
+
+}
+
+.progress-item{
+
+    margin-bottom:30px;
+
+}
+
+.skill-title{
+
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:10px;
+    font-size:18px;
+    font-weight:600;
+
+}
+
+.progress-bar{
+
+    width:100%;
+    height:14px;
+    background:#dbeafe;
+    border-radius:30px;
+    overflow:hidden;
+
+}
+
+.progress{
+
+    height:100%;
+    border-radius:30px;
+    background:#2563eb;
+
+}
+
+/*========== Skill Percentage ==========*/
+
+.html{
+    width:85%;
+}
+
+.css{
+    width:80%;
+}
+
+.word{
+    width:95%;
+}
+
+.excel{
+    width:85%;
+}
+
+.powerpoint{
+    width:90%;
+}
+
+.networking{
+    width:75%;
+}
+
+/*========== Animation ==========*/
+
+.progress{
+
+    animation:growBar 2s ease;
+
+}
+
+@keyframes growBar{
+
+    from{
+
+        width:0;
+
+    }
+
+}
+
+/*========== Creative Skills ==========*/
+
+.creative-skills{
+
+    width:90%;
+    margin:80px auto;
+    text-align:center;
+
+}
+
+.creative-skills h2{
+
+    font-size:36px;
+    color:#1b6df2;
+    margin-bottom:35px;
+
+}
+
+/*========== Mobile Responsive ==========*/
+
+@media(max-width:768px){
+
+.skills-hero h1{
+
+    font-size:36px;
+
+}
+
+.progress-section h2,
+.creative-skills h2{
+
+    font-size:30px;
+
+}
+
+.skill-title{
+
+    font-size:16px;
+
+}
+
+.progress-bar{
+
+    height:12px;
+
+}
+
+}
+/*==========================================
+        EDUCATION PAGE
+==========================================*/
+
+
+.education-section{
+
+    width:90%;
+    margin:70px auto;
+    text-align:center;
+
+}
+
+
+
+.education-hero h1{
+
+    font-size:48px;
+    color:#1b6df2;
+    margin-bottom:20px;
+
+}
+
+
+
+.education-hero p{
+
+    color:#555;
+    font-size:18px;
+
+}
+
+
+
+/* Main Timeline Box */
+
+
+.timeline-box{
+
+    margin-top:50px;
+
+    padding:50px 30px;
+
+    background:#f8faff;
+
+    border-radius:25px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.08);
+
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(2,1fr);
+
+    gap:35px;
+
+
+}
+
+
+
+/* Education Card */
+
+
+.education-box{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,0.08);
+
+
+    transition:.3s;
+
+}
+
+
+
+.education-box:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+
+/* Icon */
+
+
+.education-icon{
+
+    width:70px;
+
+    height:70px;
+
+    margin:0 auto 20px;
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+
+    background:#2563eb;
+
+    color:white;
+
+
+    border-radius:50%;
+
+
+    font-size:30px;
+
+}
+
+
+
+
+
+/* All Text Center */
+
+
+.education-box h2{
+
+    text-align:center;
+
+    color:#222;
+
+    font-size:24px;
+
+}
+
+
+
+.education-box h3{
+
+    text-align:center;
+
+    color:#1b6df2;
+
+    margin:15px 0;
+
+}
+
+
+
+.education-box p{
+
+    text-align:center;
+
+    color:#555;
+
+    line-height:1.8;
+
+}
+
+
+
+.education-box h4{
+
+    margin-top:25px;
+
+    color:#1b6df2;
+
+    text-align:center;
+
+    font-size:20px;
+
+}
+
+
+
+
+
+/* Mobile */
+
+
+@media(max-width:768px){
+
+
+.timeline-box{
+
+    grid-template-columns:1fr;
+
+}
+
+
+.education-hero h1{
+
+    font-size:36px;
+
+}
+
+
+}
+/*==========================================
+            ACHIEVEMENT PAGE
+==========================================*/
+
+.achievement-hero{
+    width:90%;
+    margin:70px auto;
+    text-align:center;
+}
+
+.achievement-hero h1{
+    font-size:48px;
+    color:#1b6df2;
+    margin-bottom:20px;
+}
+
+.achievement-hero p{
+    max-width:850px;
+    margin:auto;
+    font-size:18px;
+    line-height:1.8;
+    color:#555;
+}
+
+/*========== Achievement Section ==========*/
+
+.achievement-section{
+    width:90%;
+    margin:80px auto;
+}
+
+.achievement-section h2{
+    text-align:center;
+    font-size:36px;
+    color:#1b6df2;
+    margin-bottom:40px;
+}
+
+.achievement-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.achievement-card{
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.achievement-card:hover{
+    transform:translateY(-8px);
+}
+
+.achievement-card i{
+    font-size:45px;
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+.achievement-card h3{
+    margin-bottom:15px;
+    color:#222;
+}
+
+.achievement-card p{
+    color:#666;
+    line-height:1.7;
+}
+
+/*========== Certificate ==========*/
+
+.certificate-section{
+    width:90%;
+    margin:80px auto;
+    text-align:center;
+}
+
+.certificate-section h2{
+    font-size:36px;
+    color:#1b6df2;
+    margin-bottom:35px;
+}
+
+.certificate-list{
+    max-width:900px;
+    margin:auto;
+}
+
+.certificate-item{
+    background:#fff;
+    margin-bottom:20px;
+    padding:20px;
+    border-left:5px solid #2563eb;
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    gap:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.certificate-item i{
+    font-size:30px;
+    color:#2563eb;
+}
+
+.certificate-item p{
+    color:#555;
+    line-height:1.7;
+}
+
+/*========== Future Goals ==========*/
+
+.future-goals{
+    width:90%;
+    margin:80px auto;
+    text-align:center;
+}
+
+.future-goals h2{
+    font-size:36px;
+    color:#1b6df2;
+    margin-bottom:40px;
+}
+
+.goal-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:25px;
+}
+
+.goal-box{
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.goal-box:hover{
+    background:#2563eb;
+    color:#fff;
+    transform:translateY(-8px);
+}
+
+.goal-box:hover i,
+.goal-box:hover h3,
+.goal-box:hover p{
+    color:#fff;
+}
+
+.goal-box i{
+    font-size:40px;
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+.goal-box h3{
+    margin-bottom:15px;
+}
+
+.goal-box p{
+    color:#666;
+    line-height:1.7;
+}
+
+/*========== Responsive ==========*/
+
+@media(max-width:768px){
+
+    .achievement-hero h1{
+        font-size:36px;
+    }
+
+    .achievement-section h2,
+    .certificate-section h2,
+    .future-goals h2{
+        font-size:30px;
+    }
+
+    .certificate-item{
+        flex-direction:column;
+        text-align:center;
+    }
+
+}
+/*==========================================
+            GALLERY PAGE
+==========================================*/
+
+.gallery-hero{
+
+    width:90%;
+    margin:70px auto;
+    text-align:center;
+
+}
+
+.gallery-hero h1{
+
+    font-size:48px;
+    color:#1b6df2;
+    margin-bottom:20px;
+
+}
+
+.gallery-hero p{
+
+    max-width:800px;
+    margin:auto;
+    font-size:18px;
+    line-height:1.8;
+    color:#555;
+
+}
+
+/*========== Gallery Section ==========*/
+
+.gallery-section{
+
+    width:90%;
+    margin:70px auto;
+
+}
+
+.gallery-container{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));
+    gap:25px;
+
+}
+
+.gallery-item{
+
+    overflow:hidden;
+    border-radius:15px;
+    box-shadow:0 6px 18px rgba(0,0,0,.12);
+    transition:.4s;
+
+}
+
+.gallery-item img{
+
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    display:block;
+    transition:.4s;
+
+}
+
+.gallery-item:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.gallery-item:hover img{
+
+    transform:scale(1.08);
+
+}
+
+/*========== Responsive ==========*/
+
+@media(max-width:768px){
+
+.gallery-hero h1{
+
+    font-size:36px;
+
+}
+
+.gallery-hero p{
+
+    font-size:16px;
+
+}
+
+.gallery-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.gallery-item img{
+
+    height:240px;
+
+}
+
+}
+/*==========================================
+            HOBBIES PAGE
+==========================================*/
+
+.hobbies-hero{
+
+    width:90%;
+    margin:70px auto;
+    text-align:center;
+
+}
+
+.hobbies-hero h1{
+
+    font-size:48px;
+    color:#1b6df2;
+    margin-bottom:20px;
+
+}
+
+.hobbies-hero p{
+
+    max-width:850px;
+    margin:auto;
+    font-size:18px;
+    line-height:1.8;
+    color:#555;
+
+}
+
+/*========== Hobbies Section ==========*/
+
+.hobbies-section{
+
+    width:90%;
+    margin:80px auto;
+
+}
+
+.hobbies-section h2{
+
+    text-align:center;
+    font-size:36px;
+    color:#1b6df2;
+    margin-bottom:40px;
+
+}
+
+.hobby-container{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+
+}
+
+.hobby-card{
+
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+
+}
+
+.hobby-card:hover{
+
+    background:#2563eb;
+    color:#fff;
+    transform:translateY(-8px);
+
+}
+
+.hobby-card:hover i,
+.hobby-card:hover h3,
+.hobby-card:hover p{
+
+    color:#fff;
+
+}
+
+.hobby-card i{
+
+    font-size:42px;
+    color:#2563eb;
+    margin-bottom:20px;
+
+}
+
+.hobby-card h3{
+
+    margin-bottom:15px;
+    color:#222;
+    font-size:24px;
+
+}
+
+.hobby-card p{
+
+    color:#666;
+    line-height:1.8;
+    font-size:16px;
+
+}
+/*========== Responsive ==========*/
+
+@media(max-width:992px){
+
+    .hobby-container{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .hobbies-hero{
+
+        margin:50px auto;
+
+    }
+
+    .hobbies-hero h1{
+
+        font-size:36px;
+
+    }
+
+    .hobbies-hero p{
+
+        font-size:16px;
+        line-height:1.7;
+
+    }
+
+    .hobbies-section{
+
+        margin:60px auto;
+
+    }
+
+    .hobbies-section h2{
+
+        font-size:30px;
+
+    }
+
+    .hobby-container{
+
+        grid-template-columns:1fr;
+        gap:20px;
+
+    }
+
+    .hobby-card{
+
+        padding:25px;
+
+    }
+
+    .hobby-card i{
+
+        font-size:38px;
+
+    }
+
+    .hobby-card h3{
+
+        font-size:22px;
+
+    }
+
+    .hobby-card p{
+
+        font-size:15px;
+
+    }
+
+}
+/*==========================================
+            CONTACT PAGE
+==========================================*/
+
+.contact-hero{
+
+    width:90%;
+    margin:70px auto;
+    text-align:center;
+
+}
+
+.contact-hero h1{
+
+    font-size:48px;
+    color:#1b6df2;
+    margin-bottom:20px;
+
+}
+
+.contact-hero p{
+
+    max-width:850px;
+    margin:auto;
+    font-size:18px;
+    line-height:1.8;
+    color:#555;
+
+}
+
+/*========== Get In Touch ==========*/
+
+.contact-section{
+
+    width:90%;
+    margin:80px auto;
+
+}
+
+.contact-title{
+
+    background:#1f2937;
+    color:#fff;
+    text-align:center;
+    font-size:38px;
+    padding:22px;
+    border-radius:15px;
+    margin-bottom:50px;
+    letter-spacing:1px;
+
+}
+
+/*========== Contact Cards ==========*/
+
+.contact-container{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    align-items:stretch;
+
+}
+
+.contact-card{
+
+    background:#fff;
+    padding:35px 25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+    transition:all .4s ease;
+    cursor:pointer;
+
+}
+
+.contact-card:hover{
+
+    background:#2563eb;
+    transform:translateY(-10px) scale(1.05);
+
+}
+
+.contact-card i{
+
+    font-size:42px;
+    color:#2563eb;
+    margin-bottom:20px;
+    transition:.4s;
+
+}
+
+.contact-card:hover i{
+
+    color:#fff;
+    transform:scale(1.2) rotate(8deg);
+
+}
+
+.contact-card h3{
+
+    font-size:24px;
+    margin-bottom:15px;
+    color:#222;
+    transition:.3s;
+
+}
+
+.contact-card:hover h3{
+
+    color:#fff;
+
+}
+
+.contact-card a{
+
+    text-decoration:none;
+    color:#555;
+    font-size:17px;
+    line-height:1.7;
+    transition:.3s;
+    word-break:break-word;
+
+}
+
+.contact-card:hover a{
+
+    color:#fff;
+
+}
+
+/*========== Social Icons ==========*/
+
+.social-links{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+    margin-top:15px;
+
+}
+
+.social-links a{
+
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#2563eb;
+    color:#fff;
+    font-size:20px;
+    transition:.3s;
+
+}
+
+.social-links a:hover{
+
+    background:#fff;
+    color:#2563eb;
+    transform:scale(1.2);
+
+}
+
+/*========== Responsive ==========*/
+
+@media(max-width:768px){
+
+.contact-hero h1{
+
+    font-size:36px;
+
+}
+
+.contact-hero p{
+
+    font-size:16px;
+
+}
+
+.contact-title{
+
+    font-size:30px;
+    padding:18px;
+
+}
+
+.contact-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.contact-card{
+
+    padding:30px 20px;
+
+}
+
+.contact-card h3{
+
+    font-size:22px;
+
+}
+
+.contact-card a{
+
+    font-size:16px;
+
+}
+
+.social-links{
+
+    gap:12px;
+
+}
+
+.social-links a{
+
+    width:42px;
+    height:42px;
+    font-size:18px;
+
+}
+
+}
